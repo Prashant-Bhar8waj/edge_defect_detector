@@ -1,0 +1,66 @@
+{
+ "Apple M4 Pro": [
+  {
+   "file": "yolo11n_fp32.onnx",
+   "ms_1": 19.53,
+   "ms_4": 14.53
+  },
+  {
+   "file": "yolo11n_int8_all.onnx",
+   "ms_1": 30.06,
+   "ms_4": 12.64
+  },
+  {
+   "file": "yolo11n_int8_body.onnx",
+   "ms_1": 30.4,
+   "ms_4": 12.52
+  },
+  {
+   "file": "yolo11s_fp32.onnx",
+   "ms_1": 41.78,
+   "ms_4": 35.25
+  },
+  {
+   "file": "yolo11s_int8_all.onnx",
+   "ms_1": 74.11,
+   "ms_4": 25.67
+  },
+  {
+   "file": "yolo11s_int8_body.onnx",
+   "ms_1": 74.93,
+   "ms_4": 25.56
+  }
+ ],
+ "Intel Xeon Silver 4216": [
+  {
+   "file": "yolo11n_fp32.onnx",
+   "ms_1": 152.49,
+   "ms_4": 57.26
+  },
+  {
+   "file": "yolo11n_int8_all.onnx",
+   "ms_1": 79.11,
+   "ms_4": 35.16
+  },
+  {
+   "file": "yolo11n_int8_body.onnx",
+   "ms_1": 77.66,
+   "ms_4": 35.58
+  },
+  {
+   "file": "yolo11s_fp32.onnx",
+   "ms_1": 450.13,
+   "ms_4": 141.14
+  },
+  {
+   "file": "yolo11s_int8_all.onnx",
+   "ms_1": 173.03,
+   "ms_4": 66.0
+  },
+  {
+   "file": "yolo11s_int8_body.onnx",
+   "ms_1": 171.5,
+   "ms_4": 66.56
+  }
+ ]
+}
