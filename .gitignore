@@ -1,0 +1,12 @@
+.venv/
+data/
+runs/
+third_party/onnxruntime*/
+models/*.onnx
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.DS_Store
+cpp/detect
+*.pt
