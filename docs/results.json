@@ -1,0 +1,50 @@
+[
+ {
+  "file": "yolo11n_fp32.onnx",
+  "size_mb": 10.61,
+  "map50": 0.9599,
+  "map50_95": 0.6745,
+  "latency_ms_1_thread": 19.65,
+  "latency_ms_4_threads": 13.62
+ },
+ {
+  "file": "yolo11n_int8_all.onnx",
+  "size_mb": 3.18,
+  "map50": 0.0,
+  "map50_95": 0.0,
+  "latency_ms_1_thread": 30.8,
+  "latency_ms_4_threads": 12.63
+ },
+ {
+  "file": "yolo11n_int8_body.onnx",
+  "size_mb": 3.24,
+  "map50": 0.9586,
+  "map50_95": 0.6933,
+  "latency_ms_1_thread": 30.12,
+  "latency_ms_4_threads": 12.3
+ },
+ {
+  "file": "yolo11s_fp32.onnx",
+  "size_mb": 37.94,
+  "map50": 0.9619,
+  "map50_95": 0.6461,
+  "latency_ms_1_thread": 41.63,
+  "latency_ms_4_threads": 28.16
+ },
+ {
+  "file": "yolo11s_int8_all.onnx",
+  "size_mb": 10.12,
+  "map50": 0.0,
+  "map50_95": 0.0,
+  "latency_ms_1_thread": 72.44,
+  "latency_ms_4_threads": 25.03
+ },
+ {
+  "file": "yolo11s_int8_body.onnx",
+  "size_mb": 10.19,
+  "map50": 0.9536,
+  "map50_95": 0.67,
+  "latency_ms_1_thread": 73.0,
+  "latency_ms_4_threads": 25.19
+ }
+]
