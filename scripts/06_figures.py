@@ -14,6 +14,12 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from edgedet import NAMES, infer
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import notes_style  # noqa: E402  (the look of my study notes)
+
+notes_style.use()
+
+
 ROOT = Path(__file__).resolve().parents[1]
 COLORS = [(230, 60, 60), (60, 160, 240), (250, 170, 30), (60, 200, 90), (190, 90, 220), (40, 200, 200)]   # RGB
 
@@ -57,7 +63,7 @@ def main():
     results = {r["file"]: r for r in json.loads((ROOT / "docs/results.json").read_text())}
     latency = json.loads((ROOT / "docs/latency.json").read_text())
     label = {"fp32": "full precision", "int8_body": "8-bit, decode in float", "int8_all": "8-bit, everything"}
-    color = {"fp32": "#7f8c9a", "int8_body": "#1f77b4", "int8_all": "#d9a5a5"}
+    color = {"fp32": "#7f8c9a", "int8_body": "#2F80ED", "int8_all": "#d9a5a5"}
     fig, axes = plt.subplots(1, len(latency), figsize=(6.6 * len(latency), 3.9), sharey=True)
     for ax, (cpu, rows) in zip(np.atleast_1d(axes), latency.items()):
         names, times, colors, notes = [], [], [], []
